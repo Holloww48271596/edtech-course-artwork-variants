@@ -1,0 +1,1 @@
+"""Course artwork example package."""
